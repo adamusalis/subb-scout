@@ -1,0 +1,175 @@
+[
+    {
+        "subdomain": "www.abu.edu.ng",
+        "ips": [
+            "196.220.67.226"
+        ],
+        "open_ports": [],
+        "status": "No Web Service",
+        "server": "Unknown",
+        "takeover": "None",
+        "web_vulnerabilities": []
+    },
+    {
+        "subdomain": "portal.abu.edu.ng",
+        "ips": [
+            "196.220.67.15"
+        ],
+        "open_ports": [
+            {
+                "port": 22,
+                "service": "SSH",
+                "version": "SSH-2.0-OpenSSH_7.6p1 Ubuntu-4ubuntu0.5",
+                "vulnerabilities": []
+            },
+            {
+                "port": 80,
+                "service": "HTTP",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 443,
+                "service": "HTTPS",
+                "version": "No Banner",
+                "vulnerabilities": []
+            }
+        ],
+        "status": 200,
+        "server": "Apache/2.4.58 (Ubuntu)",
+        "takeover": "None",
+        "web_vulnerabilities": [
+            {
+                "risk": "Low/Info",
+                "cve": "N/A",
+                "desc": "Ensure server tokens are minimized to prevent version disclosure."
+            }
+        ]
+    },
+    {
+        "subdomain": "dev.abu.edu.ng",
+        "ips": [
+            "196.220.67.249"
+        ],
+        "open_ports": [
+            {
+                "port": 22,
+                "service": "SSH",
+                "version": "SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.6",
+                "vulnerabilities": []
+            },
+            {
+                "port": 80,
+                "service": "HTTP",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 443,
+                "service": "HTTPS",
+                "version": "No Banner",
+                "vulnerabilities": []
+            }
+        ],
+        "status": 500,
+        "server": "Apache/2.4.52 (Ubuntu)",
+        "takeover": "None",
+        "web_vulnerabilities": [
+            {
+                "risk": "Low/Info",
+                "cve": "N/A",
+                "desc": "Ensure server tokens are minimized to prevent version disclosure."
+            }
+        ]
+    },
+    {
+        "subdomain": "staff.abu.edu.ng",
+        "ips": [
+            "196.220.67.15"
+        ],
+        "open_ports": [
+            {
+                "port": 22,
+                "service": "SSH",
+                "version": "SSH-2.0-OpenSSH_7.6p1 Ubuntu-4ubuntu0.5",
+                "vulnerabilities": []
+            },
+            {
+                "port": 80,
+                "service": "HTTP",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 443,
+                "service": "HTTPS",
+                "version": "No Banner",
+                "vulnerabilities": []
+            }
+        ],
+        "status": 200,
+        "server": "Apache/2.4.58 (Ubuntu)",
+        "takeover": "None",
+        "web_vulnerabilities": [
+            {
+                "risk": "Low/Info",
+                "cve": "N/A",
+                "desc": "Ensure server tokens are minimized to prevent version disclosure."
+            }
+        ]
+    },
+    {
+        "subdomain": "library.abu.edu.ng",
+        "ips": [
+            "196.220.66.180"
+        ],
+        "open_ports": [
+            {
+                "port": 21,
+                "service": "FTP",
+                "version": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\r\n220-You are user number 2 of 50 allowed.\r\n220-Local time is now 01:03. Server port: 21.\r\n220-This is a private system - No anonymous login\r\n220-IPv6 connections are also welcome on this server.\r\n220 You will be disconnected after 15 minutes of inactivity.",
+                "vulnerabilities": [
+                    {
+                        "risk": "Medium",
+                        "cve": "General Configuration",
+                        "desc": "Check for anonymous login or cleartext transmission if TLS is not enforced."
+                    }
+                ]
+            },
+            {
+                "port": 22,
+                "service": "SSH",
+                "version": "SSH-2.0-OpenSSH_8.0",
+                "vulnerabilities": []
+            },
+            {
+                "port": 80,
+                "service": "HTTP",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 443,
+                "service": "HTTPS",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 3306,
+                "service": "MySQL",
+                "version": "E\u0000\u0000\u0000j\u0004Host '102.91.92.11' is not allowed to connect to this MySQL server",
+                "vulnerabilities": []
+            }
+        ],
+        "status": 403,
+        "server": "Apache",
+        "takeover": "None",
+        "web_vulnerabilities": [
+            {
+                "risk": "Low/Info",
+                "cve": "N/A",
+                "desc": "Ensure server tokens are minimized to prevent version disclosure."
+            }
+        ]
+    }
+]

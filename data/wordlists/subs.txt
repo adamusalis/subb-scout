@@ -1,0 +1,13 @@
+www
+portal
+mail
+api
+dev
+staging
+staff
+student
+result
+library
+admission
+vle(Virtual Learning Environment)
+pg(Post Graduate)

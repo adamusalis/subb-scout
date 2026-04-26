@@ -1,0 +1,212 @@
+[
+    {
+        "subdomain": "www.afit.edu.ng",
+        "ips": [
+            "162.240.54.236"
+        ],
+        "open_ports": [
+            {
+                "port": 21,
+                "service": "FTP",
+                "version": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\r\n220-You are user number 1 of 50 allowed.\r\n220-Local time is now 18:52. Server port: 21.\r\n220-This is a private system - No anonymous login\r\n220-IPv6 connections are also welcome on this server.\r\n220 You will be disconnected after 15 minutes of inactivity.",
+                "vulnerabilities": [
+                    {
+                        "risk": "Medium",
+                        "cve": "General Configuration",
+                        "desc": "Check for anonymous login or cleartext transmission if TLS is not enforced."
+                    }
+                ]
+            },
+            {
+                "port": 22,
+                "service": "SSH",
+                "version": "SSH-2.0-OpenSSH_7.4",
+                "vulnerabilities": [
+                    {
+                        "risk": "High",
+                        "cve": "CVE-2016-10012, CVE-2017-15906",
+                        "desc": "Possible privilege escalation and directory traversal in older OpenSSH versions."
+                    }
+                ]
+            },
+            {
+                "port": 80,
+                "service": "HTTP",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 443,
+                "service": "HTTPS",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 3306,
+                "service": "MySQL",
+                "version": "J\u0000\u0000\u0000\n5.7.43\u0000/\u0004\u0000)zXPe@\u0007O\u0000\b\u0002\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000e%O~Atj0eT09\u0000mysql_native_password\u0000",
+                "vulnerabilities": [
+                    {
+                        "risk": "Medium",
+                        "cve": "CVE-2023-21912",
+                        "desc": "Potential unauthorized data access via specific SQL injection vectors."
+                    }
+                ]
+            }
+        ],
+        "status": 200,
+        "server": "Apache",
+        "takeover": "None",
+        "web_vulnerabilities": [
+            {
+                "risk": "Low/Info",
+                "cve": "N/A",
+                "desc": "Ensure server tokens are minimized to prevent version disclosure."
+            }
+        ]
+    },
+    {
+        "subdomain": "portal.afit.edu.ng",
+        "ips": [
+            "162.144.12.223"
+        ],
+        "open_ports": [
+            {
+                "port": 21,
+                "service": "FTP",
+                "version": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\r\n220-You are user number 1 of 150 allowed.\r\n220-Local time is now 19:52. Server port: 21.\r\n220 You will be disconnected after 15 minutes of inactivity.",
+                "vulnerabilities": [
+                    {
+                        "risk": "Medium",
+                        "cve": "General Configuration",
+                        "desc": "Check for anonymous login or cleartext transmission if TLS is not enforced."
+                    }
+                ]
+            },
+            {
+                "port": 22,
+                "service": "SSH",
+                "version": "SSH-2.0-OpenSSH_8.7",
+                "vulnerabilities": []
+            },
+            {
+                "port": 80,
+                "service": "HTTP",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 443,
+                "service": "HTTPS",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 3306,
+                "service": "MySQL",
+                "version": "M\u0000\u0000\u0000\n5.7.44-48\u0000|\u04bb\u0000c\u0001r[+`W\u001d\u0000\u0002\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000%96\trskB,Q\u0003g\u0000mysql_native_password\u0000",
+                "vulnerabilities": []
+            }
+        ],
+        "status": 200,
+        "server": "Apache",
+        "takeover": "None",
+        "web_vulnerabilities": [
+            {
+                "risk": "Low/Info",
+                "cve": "N/A",
+                "desc": "Ensure server tokens are minimized to prevent version disclosure."
+            }
+        ]
+    },
+    {
+        "subdomain": "mail.afit.edu.ng",
+        "ips": [
+            "198.54.122.136"
+        ],
+        "open_ports": [
+            {
+                "port": 80,
+                "service": "HTTP",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 443,
+                "service": "HTTPS",
+                "version": "No Banner",
+                "vulnerabilities": []
+            }
+        ],
+        "status": "No Web Service",
+        "server": "Unknown",
+        "takeover": "None",
+        "web_vulnerabilities": []
+    },
+    {
+        "subdomain": "student.afit.edu.ng",
+        "ips": [
+            "162.240.54.236"
+        ],
+        "open_ports": [
+            {
+                "port": 21,
+                "service": "FTP",
+                "version": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\r\n220-You are user number 2 of 50 allowed.\r\n220-Local time is now 18:52. Server port: 21.\r\n220-This is a private system - No anonymous login\r\n220-IPv6 connections are also welcome on this server.\r\n220 You will be disconnected after 15 minutes of inactivity.",
+                "vulnerabilities": [
+                    {
+                        "risk": "Medium",
+                        "cve": "General Configuration",
+                        "desc": "Check for anonymous login or cleartext transmission if TLS is not enforced."
+                    }
+                ]
+            },
+            {
+                "port": 22,
+                "service": "SSH",
+                "version": "SSH-2.0-OpenSSH_7.4",
+                "vulnerabilities": [
+                    {
+                        "risk": "High",
+                        "cve": "CVE-2016-10012, CVE-2017-15906",
+                        "desc": "Possible privilege escalation and directory traversal in older OpenSSH versions."
+                    }
+                ]
+            },
+            {
+                "port": 80,
+                "service": "HTTP",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 443,
+                "service": "HTTPS",
+                "version": "No Banner",
+                "vulnerabilities": []
+            },
+            {
+                "port": 3306,
+                "service": "MySQL",
+                "version": "J\u0000\u0000\u0000\n5.7.43\u00000\u0004\u0000Ie\u001f#1ja4\u0000\b\u0002\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001f\u0007sKJN5\u001b\u0016\u001dLu\u0000mysql_native_password\u0000",
+                "vulnerabilities": [
+                    {
+                        "risk": "Medium",
+                        "cve": "CVE-2023-21912",
+                        "desc": "Potential unauthorized data access via specific SQL injection vectors."
+                    }
+                ]
+            }
+        ],
+        "status": 403,
+        "server": "Apache",
+        "takeover": "None",
+        "web_vulnerabilities": [
+            {
+                "risk": "Low/Info",
+                "cve": "N/A",
+                "desc": "Ensure server tokens are minimized to prevent version disclosure."
+            }
+        ]
+    }
+]
